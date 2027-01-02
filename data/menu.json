@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "name": "Ốc mít luộc",
+    "category": "CÁC MÓN ỐC",
+    "price": 50000,
+    "available": true,
+    "img": "images/foods/ocmitluoc.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Ốc mít xào sả ớt",
+    "category": "CÁC MÓN ỐC",
+    "price": 60000,
+    "available": true,
+    "img": "images/foods/ocmitxaoxaot.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Ốc len xào dừa",
+    "category": "CÁC MÓN ỐC",
+    "price": 75000,
+    "available": true,
+    "img": "images/foods/oclenxaodua.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Ốc móng tay xào rau muống",
+    "category": "CÁC MÓN ỐC",
+    "price": 70000,
+    "available": true,
+    "img": "images/foods/ocmongtayxaoraumuong.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Ốc móng tay xào bơ tỏi",
+    "category": "CÁC MÓN ỐC",
+    "price": 75000,
+    "available": true,
+    "img": "images/foods/ocmongtayxaobotoi.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Ốc cà na rang muối",
+    "category": "CÁC MÓN ỐC",
+    "price": 70000,
+    "available": true,
+    "img": "images/foods/occanarangmuoi.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Ốc nhồi hấp sả",
+    "category": "CÁC MÓN ỐC",
+    "price": 65000,
+    "available": true,
+    "img": "images/foods/ocnhoihapxa.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Ốc bươu xào sả ớt",
+    "category": "CÁC MÓN ỐC",
+    "price": 60000,
+    "available": true,
+    "img": "images/foods/ocbuouxaoxaot.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Ốc mỡ xào me",
+    "category": "CÁC MÓN ỐC",
+    "price": 75000,
+    "available": true,
+    "img": "images/foods/ocmoxaome.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Ốc đá luộc",
+    "category": "CÁC MÓN ỐC",
+    "price": 55000,
+    "available": true,
+    "img": "images/foods/ocdaluoc.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Ngao hấp sả",
+    "category": "NGAO, SÒ, HẾN",
+    "price": 45000,
+    "available": true,
+    "img": "images/foods/ngaohapxa.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Ngao xào bơ tỏi",
+    "category": "NGAO, SÒ, HẾN",
+    "price": 55000,
+    "available": true,
+    "img": "images/foods/ngaoxaobotoi.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Ngao xào sả ớt",
+    "category": "NGAO, SÒ, HẾN",
+    "price": 50000,
+    "available": true,
+    "img": "images/foods/ngaoxaoxaot.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Sò huyết rang me",
+    "category": "NGAO, SÒ, HẾN",
+    "price": 80000,
+    "available": true,
+    "img": "images/foods/sohuyetrangme.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Sò lông nướng mỡ hành",
+    "category": "NGAO, SÒ, HẾN",
+    "price": 75000,
+    "available": true,
+    "img": "images/foods/solongnuongmohanh.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Hến xúc bánh đa",
+    "category": "NGAO, SÒ, HẾN",
+    "price": 50000,
+    "available": true,
+    "img": "images/foods/henxucbanhda.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Khoai tây chiên",
+    "category": "ĐỒ ĂN VẶT",
+    "price": 30000,
+    "available": true,
+    "img": "images/foods/khoaitaychien.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Ngô chiên",
+    "category": "ĐỒ ĂN VẶT",
+    "price": 30000,
+    "available": true,
+    "img": "images/foods/ngochien.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Nem chua rán",
+    "category": "ĐỒ ĂN VẶT",
+    "price": 45000,
+    "available": true,
+    "img": "images/foods/nemchuaran.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Chân gà sả tắc",
+    "category": "ĐỒ ĂN VẶT",
+    "price": 60000,
+    "available": true,
+    "img": "images/foods/changaxatac.jpg"
+  },
+  {
+    "id": 21,
+    "name": "Chân gà nướng",
+    "category": "ĐỒ ĂN VẶT",
+    "price": 65000,
+    "available": true,
+    "img": "images/foods/changanuong.jpg"
+  },
+  {
+    "id": 22,
+    "name": "Cánh gà chiên nước mắm",
+    "category": "ĐỒ ĂN VẶT",
+    "price": 75000,
+    "available": true,
+    "img": "images/foods/canhgachienmam.jpg"
+  },
+  {
+    "id": 23,
+    "name": "Đậu phụ chiên",
+    "category": "ĐỒ ĂN VẶT",
+    "price": 25000,
+    "available": true,
+    "img": "images/foods/dautamhanh.jpg"
+  },
+  {
+    "id": 24,
+    "name": "Lạc rang",
+    "category": "ĐỒ ĂN VẶT",
+    "price": 15000,
+    "available": true,
+    "img": "images/foods/lacrang.jpg"
+  },
+  {
+    "id": 25,
+    "name": "Cá viên chiên",
+    "category": "ĐỒ ĂN VẶT",
+    "price": 35000,
+    "available": true,
+    "img": "images/foods/cavienchien.jpg"
+  },
+  {
+    "id": 26,
+    "name": "Coca-Cola",
+    "category": "ĐỒ UỐNG",
+    "price": 15000,
+    "available": true,
+    "img": "images/foods/coca.jpg"
+  },
+  {
+    "id": 27,
+    "name": "Pepsi",
+    "category": "ĐỒ UỐNG",
+    "price": 15000,
+    "available": true,
+    "img": "images/foods/pepsi.jpg"
+  },
+  {
+    "id": 28,
+    "name": "7Up",
+    "category": "ĐỒ UỐNG",
+    "price": 15000,
+    "available": true,
+    "img": "images/foods/7up.jpg"
+  },
+  {
+    "id": 29,
+    "name": "Sting",
+    "category": "ĐỒ UỐNG",
+    "price": 15000,
+    "available": true,
+    "img": "images/foods/sting.jpg"
+  },
+  {
+    "id": 30,
+    "name": "Trà đá",
+    "category": "ĐỒ UỐNG",
+    "price": 5000,
+    "available": true,
+    "img": "images/foods/trada.jpg"
+  },
+  {
+    "id": 31,
+    "name": "Trà chanh",
+    "category": "ĐỒ UỐNG",
+    "price": 15000,
+    "available": true,
+    "img": "images/foods/trachanh.jpg"
+  },
+  {
+    "id": 32,
+    "name": "Trà tắc",
+    "category": "ĐỒ UỐNG",
+    "price": 15000,
+    "available": true,
+    "img": "images/foods/tratac.jpg"
+  },
+  {
+    "id": 33,
+    "name": "Nước suối",
+    "category": "ĐỒ UỐNG",
+    "price": 10000,
+    "available": true,
+    "img": "images/foods/nuocsuoi.jpg"
+  },
+  {
+    "id": 34,
+    "name": "Bia Hà Nội",
+    "category": "ĐỒ UỐNG",
+    "price": 20000,
+    "available": true,
+    "img": "images/foods/biahanoi.jpg"
+  },
+  {
+    "id": 35,
+    "name": "Bia Tiger",
+    "category": "ĐỒ UỐNG",
+    "price": 25000,
+    "available": true,
+    "img": "images/foods/biatiger.jpg"
+  }
+]
