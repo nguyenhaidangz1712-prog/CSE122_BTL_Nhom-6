@@ -1,0 +1,91 @@
+body {
+  background-color: #f8f9fa;
+  color: #212529;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.site-navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.site-navbar .navbar-brand {
+  font-weight: 700;
+  color: #c0392b;
+}
+
+.site-navbar .nav-link {
+  color: #333333;
+  font-weight: 500;
+}
+
+.site-navbar .nav-link:hover,
+.site-navbar .nav-link.active {
+  color: #c0392b;
+}
+
+.site-navbar .nav-link.active {
+  border-bottom: 2px solid #c0392b;
+}
+
+.btn-brand {
+  background-color: #c0392b;
+  border-color: #c0392b;
+  color: #ffffff;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.btn-brand:hover {
+  background-color: #a93226;
+  border-color: #a93226;
+  color: #ffffff;
+}
+
+.thumb-link {
+  display: inline-block;
+  width: 50px;
+  height: 38px;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid #dee2e6;
+  flex-shrink: 0;
+}
+
+.thumb-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.floating-call-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1030;
+  border-radius: 50px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.site-footer {
+  background-color: #1f2924;
+  color: #dce3df;
+  border-top: 3px solid #c0392b;
+}
+
+.site-footer a {
+  color: #f3c68f;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
